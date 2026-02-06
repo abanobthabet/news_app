@@ -1,6 +1,13 @@
-# newsapp
+# News App
+Flutter application that displays news using REST API.
 
-A new Flutter project.
+## Features
+- Fetches news from API
+- State management using Cubit
+- Clean UI
+
+## Tech
+Flutter, Dart, REST API, Cubit
 
 ## Getting Started
 
